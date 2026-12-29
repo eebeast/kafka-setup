@@ -154,3 +154,12 @@ Highlights specific lines in your shell history for inspection.
 
 ---
 
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `kafka-scala/` | Project directory |
+| `kafka-ts/` | Project directory |
+| `ConnectKafkaToSparkStreamingUsingSparkShell.md` | Documentation or learning notes |
+| `ConnectKafkaToSparkStreamingViaSBT.md` | Documentation or learning notes |
+| `HowToInstallKafkaInTerminal.md` | Documentation or learning notes |
